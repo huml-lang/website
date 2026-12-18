@@ -35,10 +35,11 @@
       <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle nav">☰</label>
 
       <div class="items">
-        <a href="https:&#x2F;&#x2F;huml.io" >Home</a>
-        <a href="https:&#x2F;&#x2F;huml.io&#x2F;specifications&#x2F;v0-2-0&#x2F;" >Specification (v0.2.0)</a>
-        <a href="https:&#x2F;&#x2F;huml.io&#x2F;code&#x2F;" >Code</a>
-        <a href="https:&#x2F;&#x2F;huml.io&#x2F;playground&#x2F;" >Playground</a>
+        <a href="https://huml.io" >Home</a>
+        <a href="https://huml.io/specifications/v0-2-0/" >Specification (v0.2.0)</a>
+        <a href="https://huml.io/code/" >Code</a>
+        <a href="https://huml.io/playground/" >Playground</a>
+        <a href="https://huml.io/changelog/" >Changelog</a>
         <a href="https://github.com/huml-lang" target="_blank">GitHub</a>
       </div>
     </nav>
@@ -55,26 +56,24 @@
 <main class="content">
   <section class="intro">
     
-    <pre data-lang="huml" style="background-color:#282c34;color:#abb2bf;" class="language-huml "><code class="language-huml" data-lang="huml"><span style="font-style:italic;color:#5c6370;"># A sample HUML document.
-</span><span style="color:#e06c75;">website</span><span>::
-</span><span>  </span><span style="color:#e06c75;">hostname</span><span>: </span><span style="color:#98c379;">&quot;huml.io&quot;
-</span><span>  </span><span style="color:#e06c75;">ports</span><span>:: </span><span style="color:#d19a66;">80</span><span>, </span><span style="color:#d19a66;">443 </span><span style="font-style:italic;color:#5c6370;"># Inline list.
-</span><span>  </span><span style="color:#e06c75;">enabled</span><span>: </span><span style="color:#d19a66;">true
-</span><span>  </span><span style="color:#e06c75;">factor</span><span>: </span><span style="color:#d19a66;">3.14
-</span><span>  </span><span style="color:#e06c75;">props</span><span>:: </span><span style="color:#e06c75;">mime_type</span><span>: </span><span style="color:#98c379;">&quot;text/html&quot;</span><span>, </span><span style="color:#e06c75;">encoding</span><span>: </span><span style="color:#98c379;">&quot;gzip&quot; </span><span style="font-style:italic;color:#5c6370;"># Inline dict.
-</span><span>  </span><span style="color:#e06c75;">tags</span><span>:: </span><span style="font-style:italic;color:#5c6370;"># Multi-line list.
-</span><span>    - </span><span style="color:#98c379;">&quot;markup&quot;
-</span><span>    - </span><span style="color:#98c379;">&quot;webpage&quot;
-</span><span>    - </span><span style="color:#98c379;">&quot;schema&quot;
-</span><span>
-</span><span style="color:#e06c75;">haikus</span><span>::
-</span><span>  </span><span style="color:#e06c75;">one</span><span>: &quot;&quot;&quot;
-</span><span style="color:#98c379;">    A quiet language
-</span><span style="color:#98c379;">    Lines fall into their places
-</span><span style="color:#98c379;">    Nothing out of place
-</span><span style="color:#98c379;">  &quot;&quot;&quot;
-</span></code></pre>
-<br />
+    <pre class="giallo" style="color: #ABB2BF; background-color: #282C34;" ><code data-lang="huml"><span class="giallo-l"><span style="color: #7F848E;font-style: italic;"># A sample HUML document.</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">website</span><span>::</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  hostname</span><span>:</span><span style="color: #98C379;"> &quot;huml.io&quot;</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  ports</span><span>::</span><span style="color: #D19A66;"> 80</span><span>,</span><span style="color: #D19A66;"> 443</span><span style="color: #7F848E;font-style: italic;"> # Inline list.</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  enabled</span><span>:</span><span style="color: #D19A66;"> true</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  factor</span><span>:</span><span style="color: #D19A66;"> 3.14</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  props</span><span>::</span><span style="color: #E06C75;"> mime_type</span><span>:</span><span style="color: #98C379;"> &quot;text/html&quot;</span><span>,</span><span style="color: #E06C75;"> encoding</span><span>:</span><span style="color: #98C379;"> &quot;gzip&quot;</span><span style="color: #7F848E;font-style: italic;"> # Inline dict.</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  tags</span><span>::</span><span style="color: #7F848E;font-style: italic;"> # Multi-line list.</span></span>
+<span class="giallo-l"><span>    -</span><span style="color: #98C379;"> &quot;markup&quot;</span></span>
+<span class="giallo-l"><span>    -</span><span style="color: #98C379;"> &quot;webpage&quot;</span></span>
+<span class="giallo-l"><span>    -</span><span style="color: #98C379;"> &quot;schema&quot;</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #E06C75;">haikus</span><span>::</span></span>
+<span class="giallo-l"><span style="color: #E06C75;">  one</span><span>: &quot;&quot;&quot;</span></span>
+<span class="giallo-l"><span style="color: #98C379;">    A quiet language</span></span>
+<span class="giallo-l"><span style="color: #98C379;">    Lines fall into their places</span></span>
+<span class="giallo-l"><span style="color: #98C379;">    Nothing out of place</span></span>
+<span class="giallo-l"><span>  &quot;&quot;&quot;</span></span></code></pre><br />
 <h2 id="motivation">Motivation</h2>
 <ul>
 <li>HUML was primarily born out of the numerous frustrations with YAML, where one easy-to-miss, accidental indentation change can dangerously alter the semantics of a document.</li>

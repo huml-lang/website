@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  
+    <title>HUML changelog</title>
+  
+  
+  
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="https://huml.io/rss.xml">
+  
+
+  
+  <meta name="description" content="HUML specification version changelog" />
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta property="og:image" content="https://huml.io/static/thumb.png?h=3aa3b3a5c8a4070cdfa0">
+  <link rel="shortcut icon" href="https://huml.io/static/favicon.png" />
+  <link rel="stylesheet" type="text/css" media="screen" href="https://huml.io/static/base.css?h=3830e68890e9c49262ad" />
+  <link rel="stylesheet" type="text/css" media="screen" href="https://huml.io/static/style.css?h=73f78d0cc84bb2ab9d8a" />
+</head>
+
+<body class=" page page-changelog">
+  
+
+<main class="container main">
+  <header class="header row">
+    <div class="col-3 col-fix">
+      <div class="logo"><a href="https://huml.io"><img src="https://huml.io/static/logo.svg" alt="HUML :: Human-oriented Markup Language" /></a></div>
+    </div>
+    <nav class="col-9 col-fix nav">
+      <input type="checkbox" id="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle nav">☰</label>
+
+      <div class="items">
+        <a href="https://huml.io" >Home</a>
+        <a href="https://huml.io/specifications/v0-2-0/" >Specification (v0.2.0)</a>
+        <a href="https://huml.io/code/" >Code</a>
+        <a href="https://huml.io/playground/" >Playground</a>
+        <a href="https://huml.io/changelog/" class="active">Changelog</a>
+        <a href="https://github.com/huml-lang" target="_blank">GitHub</a>
+      </div>
+    </nav>
+  </header>
+  <section class="section content">
+    
+<section class="page">
+  <h1 id="changelog">Changelog</h1>
+<h2 id="v0-2-0"><a href="https://huml.io/specifications/v0-2-0/">v0.2.0</a></h2>
+<p><sup>December 2025</sup></p>
+<ul>
+<li>Removed <code>```</code> (backtick) multi-line strings completely.</li>
+<li><code>"""</code> multi-line strings now preserve spaces (they were previously auto-stripped). Space-stripping multi-line strings are completely removed.</li>
+<li>Standard escape sequences (<code>\n</code>, <code>\f</code>, <code>\r</code>, <code>\t</code>, <code>\v</code>) are supported in both keys and single-line string values.</li>
+<li>Grammar: comments after <code>::</code> and <code>"""</code> no longer require preceding whitespace.</li>
+</ul>
+<h2 id="v0-1-0"><a href="https://huml.io/specifications/v0-1-0/">v0.1.0</a></h2>
+<p><sup>July 2025</sup></p>
+<ul>
+<li>Initial release.</li>
+</ul>
+ 
+</section>
+
+  </section>
+  
+  <footer class="footer"><a href="https://nadh.in">Kailash Nadh</a> / Website content is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/"> CC BY-SA 4.0</a></footer>
+</main>
+<script>
+(() => {
+  document.querySelectorAll('a[data-copy-clipboard]').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const pre = [...document.querySelectorAll('pre')]
+        .reverse()
+        .find(el => el.compareDocumentPosition(link) & Node.DOCUMENT_POSITION_FOLLOWING);
+      if (pre) {
+        navigator.clipboard.writeText(pre.innerText);
+        const originalText = link.innerText;
+        link.innerText = 'Copied ✓';
+        setTimeout(() => link.innerText = originalText, 2000);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
