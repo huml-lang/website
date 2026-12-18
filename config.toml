@@ -4,10 +4,9 @@ generate_feeds = true
 generate_sitemap = true
 feed_filenames = ["rss.xml"]
 
-[markdown]
-highlight_code = true
-highlight_theme = "two-dark"
-extra_syntaxes_and_themes = ["syntaxes"]
+[markdown.highlighting]
+theme = "one-dark-pro"
+extra_grammars = ["syntaxes/huml.tmLanguage.json"]
 
 [extra]
 default_title = "HUML :: Human-oriented Markup Language"

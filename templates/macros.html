@@ -1,4 +1,4 @@
-{% macro page_link(name, path) -%}
+{% component page_link(name, path, current_url) -%}
   {%- set target_url = get_url(path=path) -%}
   <a href="{{ target_url }}" {% if current_url == target_url %}class="active"{% endif %}>{{ name }}</a>
-{%- endmacro page_link %}
+{%- endcomponent page_link %}
