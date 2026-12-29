@@ -11,6 +11,7 @@ This page contains links to various HUML-related resources such as parser implem
 
 | Language    | Library                                                                      |
 | ----------- | ---------------------------------------------------------------------------- |
+| Blood       | [@mr-karan/huml-blood](https://github.com/mr-karan/huml-blood)               |
 | Dotnet      | [@primeBeri/huml-dotnet](https://github.com/primeBeri/huml-dotnet)           |
 | Elixir      | [@rahultumpala/huml-ex](https://github.com/rahultumpala/huml-ex)             |
 | Go          | [@huml-lang/go-huml](https://github.com/huml-lang/go-huml)                   |
